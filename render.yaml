@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: smart-emergency-system
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
